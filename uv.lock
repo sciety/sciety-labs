@@ -1771,14 +1771,14 @@ wheels = [
 
 [[package]]
 name = "types-bleach"
-version = "6.4.0.20261223"
+version = "6.4.0.20261226"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "types-html5lib" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6b/9b/cbb12be1f744e48963d9c31361fa841b4eabc511bae0ded23ac2f6d21d80/types_bleach-6.4.0.20261223.tar.gz", hash = "sha256:4b1a720ffe6f18eccbe3803726589105031b2516b457ae8d17a556a68f2127fe", size = 11926, upload-time = "2026-12-23T07:59:24.303Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/40/53/819e2beee9df2e99363bcdf08d6314cba02cb8cf051c05815bf85ba6c689/types_bleach-6.4.0.20261226.tar.gz", hash = "sha256:6dc67d2ddcb7f43cba7fa36ad275b8fee8cc517f57a24da3d11b2f98bdd208ad", size = 11933, upload-time = "2026-12-26T07:57:12.063Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2f/b2/24532450c0c64b631c93a273a98acc931b7b3d88d1da170f4652c49e2719/types_bleach-6.4.0.20261223-py3-none-any.whl", hash = "sha256:14642c4a0b4f33f8b67db83c7456b770f42566f91bccee8f09a5dc2426991479", size = 12048, upload-time = "2026-12-23T07:59:23.535Z" },
+    { url = "https://files.pythonhosted.org/packages/07/1d/ca6624ee2b1cde9f9473af4073d53c7ff1b7e58925186da8fc1e48ad9104/types_bleach-6.4.0.20261226-py3-none-any.whl", hash = "sha256:3e5e4a75d3c49272144d8edbff5cfd97d3a7ff861c1eb568916f90ea870333cc", size = 12046, upload-time = "2026-12-26T07:57:11.155Z" },
 ]
 
 [[package]]
